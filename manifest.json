@@ -1,0 +1,21 @@
+{
+  "name": "حلم الوزن والرشاقة",
+  "short_name": "حلم",
+  "description": "An interactive product catalog for the 'Dream of Weight and Fitness' center, specializing in nutrition and fitness supplements. The app includes an admin panel for managing products.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#111827",
+  "theme_color": "#FBBF24",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
